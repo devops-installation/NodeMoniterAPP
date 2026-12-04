@@ -1,0 +1,17 @@
+{
+  "name": "tattvora-infrastructure-lab",
+  "version": "1.0.0",
+  "description": "Tattvora Infrastructure Lab - AWS Infrastructure Testing & Diagnostics Dashboard",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm --prefix frontend run build",
+    "start": "node backend/src/server.js",
+    "dev:backend": "node --watch backend/src/server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test": "node --test tests/backend.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
